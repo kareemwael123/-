@@ -1,30 +1,9 @@
-export type StageId = 'primary' | 'prep' | 'secondary';
-
-export interface Subject {
+export interface NvidiaModel {
   id: string;
-  name: string;
-  icon: string;
-  description?: string;
-}
-
-export interface Grade {
-  id: string;
-  name: string;
-  subjects: Subject[];
-}
-
-export interface Stage {
-  id: StageId;
-  name: string;
-  description: string;
-  grades: Grade[];
-  color: string;
-  icon: any; // Using Lucide icons components
+  owned_by?: string;
 }
 
 export interface ChatMessage {
-  id: string;
-  role: 'user' | 'model';
-  text: string;
-  isError?: boolean;
+  role: 'user' | 'assistant';
+  content: string;
 }
