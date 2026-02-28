@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# NVIDIA AI Studio (Arabic)
 
-# Run and deploy your AI Studio app
+واجهة ويب كاملة لتجربة موديلات NVIDIA للكتابة والصور من خلال NVIDIA NIM API.
 
-This contains everything you need to run your app locally.
+## المزايا
+- تحميل موديلات NVIDIA مباشرة من API (`/v1/models`).
+- تبويب خاص بموديلات الكتابة (Chat Completions).
+- تبويب خاص بموديلات الصور (Image Generation).
+- اختيار الموديل المطلوب من قائمة واحدة.
+- واجهة عربية جاهزة.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1zg6N7wQai7XObshEbb6srg7KsPJw6AT7
+## التشغيل
+1. تثبيت الحزم:
+   ```bash
+   npm install
+   ```
+2. (اختياري) أضف المفتاح في `.env`:
+   ```bash
+   VITE_NVIDIA_API_KEY=nvapi-...
+   ```
+3. تشغيل المشروع:
+   ```bash
+   npm run dev
+   ```
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+> يمكنك أيضاً إدخال الـ API Key مباشرة من الواجهة بدون `.env`.
